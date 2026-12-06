@@ -1,14 +1,22 @@
 <h1 align="center">Hi, I'm Samin 👋</h1>
-<h3 align="center">AI Automation Engineer · LLM pipelines · Computer Vision · Workflow automation</h3>
+<h3 align="center">Forward Deployed Engineer · I sit with the customer, then ship what they need</h3>
 
 <p align="center">
-I build AI systems that run in production for real businesses in Bangladesh —<br/>
-from reading Bangla/Banglish customer comments to recognising faces on factory CCTV.
+I work on-site with real businesses in Bangladesh, find where the work actually breaks,<br/>
+and ship production software around it: ERPs, AI pipelines, computer vision and hardware integrations.
 </p>
 
 ---
 
 ### 🚀 Featured work
+
+#### 🏗️ [Sand-Trading & Dredging ERP](https://github.com/samin2005/sand-trading-erp-showcase) — built on-site for a 3-company group
+Bilingual (বাংলা / English) ERP and POS for a dredging and sand-trading group. Requirements were gathered in the yard, not from a spec.
+- **Hardware in a web app:** USB fingerprint reader via a local Node bridge (FFI → vendor SDK). One touch fills a driver's challan
+- **AI that fills forms but never saves them:** Bangla voice entry and an in-app assistant, with every action validated on the server
+- **One app, separate schema per company**, head-office oversight, WebAuthn approvals, QR and face attendance, HR, chat, SMS and WhatsApp
+- **Runs on one office PC:** one-click `start.bat` deploy, Cloudflare Tunnel on the client's domain, host lock, daily backups
+- `Next.js 15` `TypeScript` `Prisma` `PostgreSQL (Neon)` `WebAuthn` `Gemini` `Cloudflare`
 
 #### 🎯 [Lead Collector](https://github.com/samin2005/lead-collector) — AI lead detection for Facebook sellers
 Detects buying intent in **Bangla and Banglish** Facebook Page comments and gets the seller
@@ -33,11 +41,6 @@ through Playwright browser automation, controlled from a local web panel.
 - **Licensing I built:** Ed25519-signed per-PC keys, an online activation server on Cloudflare Workers + D1 with device limits, revocation and a multi-admin dashboard
 - **Code protection:** obfuscation + V8 bytecode, signed auto-updates checked with SHA-256
 - `Node.js` `Playwright` `ffmpeg` `yt-dlp` `Cloudflare Workers` `D1` `Ed25519`
-
-#### 🏗️ Sand Trading ERP — business management system *(private)*
-Bilingual (বাংলা / English) ERP for a sand-trading business: barcode challans, vouchers,
-stock, dues, ledgers, P&L, Excel reports, automatic SMS and WhatsApp messages. One-click install on any Windows PC.
-- `Next.js 15` `TypeScript` `Prisma` `Tailwind`
 
 ---
 
@@ -75,11 +78,13 @@ stock, dues, ledgers, P&L, Excel reports, automatic SMS and WhatsApp messages. O
 ---
 
 ### 💡 How I work
+- **Start where the work happens.** I learn the problem in the yard, on the factory floor or in the office, then turn it into software.
 - **Production first.** Each featured project above runs for a real business, not just as a demo.
+- **Deploy where the customer is.** That can be a single office PC, existing CCTV or a USB sensor. I make it run there, reliably.
 - **Cost is a design constraint.** Cheap deterministic layers handle the bulk of the work, and the LLM only gets what they can't resolve.
 - **AI output gets checked before it acts.** Models are guarded and their output is validated before it reaches customers.
 - **I write down what broke.** Incidents become design rules and documentation.
 
 ---
 
-<p align="center"><i>Open to AI Automation Engineer roles · Remote or Bangladesh</i></p>
+<p align="center"><i>Open to Forward Deployed Engineer and AI Automation Engineer roles · Remote or Bangladesh</i></p>
